@@ -50,22 +50,22 @@ Pack one material:
 
 ## Option 2: Run the Python script
 
-Install Pillow first:
+Install `uv` if you don't have it already:
 
 ```powershell
-py -m pip install pillow
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
 Run the GUI from the script:
 
 ```powershell
-py .\enfusion_texture_converter.py
+uv run enfusion_texture_converter.py
 ```
 
 Run the script from CLI:
 
 ```powershell
-py .\enfusion_texture_converter.py `
+uv run enfusion_texture_converter.py `
   --name VehicleBody `
   --output-dir "C:\Packed\VehicleBody" `
   --albedo "C:\Source\VehicleBody_a.png" `

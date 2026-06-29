@@ -1,0 +1,14 @@
+[project]
+name = "enfusion-texture-packer"
+version = "0.1.0"
+description = "Bakes Texture files for PBR into Enfusion BCR NMO formats TIFS for importing to Enfusion. CLI included also"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pillow>=12.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.21.0",
+]
